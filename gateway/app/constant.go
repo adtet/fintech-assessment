@@ -1,0 +1,25 @@
+package app
+
+var (
+	STATUS_NOK                  = "NOK"
+	STATUS_OK                   = "OK"
+	FAIL_ENCRYPT_PIN            = "fail encrypt pin"
+	FAIL_CREATE_USER            = "fail create user"
+	FAIL_NOHP_EXISTED           = "fail no_hp has been existed"
+	FAIL_NIK_EXISTED            = "fail nik has been existed"
+	FAIL_FORBIDDEN_ACCOUNT      = "forbidden account"
+	FAIL_ACCOUNT_DEST_INVALID   = "no_rekening tujuan tidak valid"
+	FAIL_ACCOUNT_SOURCE_INVALID = "no_rekening asal tidak valid"
+	TRX_TYPE_TOPUP              = "TOPUP"
+	FAIL_TRX_TOPUP              = "fail topup transaction"
+	FAIL_TRX_WITHDRAW           = "fail withdraw transaction"
+	FAIL_TRX_TRANSFER           = "fail transfer transaction"
+	SUCCESS_TRX_TOPUP           = "success topup transaction"
+	SUCCESS_TRX_WITHDRAW        = "success withdraw transaction"
+	SUCCESS_TRX_TRANSFER        = "success transfer transaction"
+	FAIL_BALANCE                = "not sufficient balannce"
+	TRX_TYPE_WITHDRAW           = "WITHDRAW"
+	TRX_TYPE_TRANSFER           = "TRANSFER"
+	FAIL_GET_ACCOUNT            = "fail get account"
+	SUCCESS_GET_ACCOUNT         = "success get account"
+)

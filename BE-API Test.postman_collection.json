@@ -1,0 +1,354 @@
+{
+	"info": {
+		"_postman_id": "514f6807-fa0f-45f3-a998-2cc40774ad0b",
+		"name": "BE-API Test",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "29236782",
+		"_collection_link": "https://cloudy-crescent-747717.postman.co/workspace/BE-Assesment~e64fafac-f86e-4686-8fc7-22b1ae23f723/collection/29236782-514f6807-fa0f-45f3-a998-2cc40774ad0b?action=share&source=collection_link&creator=29236782"
+	},
+	"item": [
+		{
+			"name": "User",
+			"item": [
+				{
+					"name": "Daftar",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"nama\":\"geno\",\r\n    \"nik\":\"137111281099008\",\r\n    \"no_hp\":\"085847893125\",\r\n    \"pin\":\"123456\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:15000/user/daftar",
+							"host": [
+								"localhost"
+							],
+							"port": "15000",
+							"path": [
+								"user",
+								"daftar"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "200",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"nama\":\"geno\",\r\n    \"nik\":\"137111281099008\",\r\n    \"no_hp\":\"085847893125\",\r\n    \"pin\":\"123456\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "localhost:15000/user/daftar",
+									"host": [
+										"localhost"
+									],
+									"port": "15000",
+									"path": [
+										"user",
+										"daftar"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Date",
+									"value": "Sun, 14 Dec 2025 05:44:03 GMT"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Content-Length",
+									"value": "77"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"OK\",\n    \"remark\": \"Success Daftar\",\n    \"data\": {\n        \"no_rekening\": \"2239830247\"\n    }\n}"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Transaction",
+			"item": [
+				{
+					"name": "TopUp",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "85774997.123456",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"no_rekening\":\"85774997\",\r\n    \"nominal\":3000\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:15000/transaction/topup",
+							"host": [
+								"localhost"
+							],
+							"port": "15000",
+							"path": [
+								"transaction",
+								"topup"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "200",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "2239830247.123456",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"no_rekening\":\"2239830247\",\r\n    \"nominal\":3000\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "localhost:15000/transaction/topup",
+									"host": [
+										"localhost"
+									],
+									"port": "15000",
+									"path": [
+										"transaction",
+										"topup"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Date",
+									"value": "Sun, 14 Dec 2025 05:44:33 GMT"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Content-Length",
+									"value": "52"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"OK\",\n    \"remark\": \"success topup transaction\"\n}"
+						}
+					]
+				},
+				{
+					"name": "WithDraw",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "2239830247.123456",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"no_rekening\":\"2239830247\",\r\n    \"nominal\":1000\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:15000/transaction/withdraw",
+							"host": [
+								"localhost"
+							],
+							"port": "15000",
+							"path": [
+								"transaction",
+								"withdraw"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "200",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "2239830247.123456",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"no_rekening\":\"2239830247\",\r\n    \"nominal\":1000\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "localhost:15000/transaction/withdraw",
+									"host": [
+										"localhost"
+									],
+									"port": "15000",
+									"path": [
+										"transaction",
+										"withdraw"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Date",
+									"value": "Sun, 14 Dec 2025 05:47:34 GMT"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Content-Length",
+									"value": "55"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"OK\",\n    \"remark\": \"success withdraw transaction\"\n}"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Account",
+			"item": [
+				{
+					"name": "Get Account",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "2239830247.123456",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "localhost:15000/account?account_no=2239830247",
+							"host": [
+								"localhost"
+							],
+							"port": "15000",
+							"path": [
+								"account"
+							],
+							"query": [
+								{
+									"key": "account_no",
+									"value": "2239830247"
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "200",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "2239830247.123456",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "localhost:15000/account?account_no=2239830247",
+									"host": [
+										"localhost"
+									],
+									"port": "15000",
+									"path": [
+										"account"
+									],
+									"query": [
+										{
+											"key": "account_no",
+											"value": "2239830247"
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Date",
+									"value": "Sun, 14 Dec 2025 05:45:41 GMT"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Content-Length",
+									"value": "96"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"OK\",\n    \"remark\": \"success get account\",\n    \"data\": {\n        \"account_no\": \"2239830247\",\n        \"balance\": 3000\n    }\n}"
+						}
+					]
+				}
+			]
+		}
+	]
+}
